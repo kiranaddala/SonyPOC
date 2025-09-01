@@ -4,7 +4,7 @@ class HandlePopups {
         const cookieBtn = await $('//button[text()="Accept All"]');
         if (await cookieBtn.isDisplayed()) {
             await cookieBtn.click();
-            console.log("✅ Cookies accepted");
+            console.log("Cookies accepted");
         }
     }
 
@@ -12,7 +12,7 @@ class HandlePopups {
         const popupCloseBtn = await $('button[aria-label="Close"]'); 
         if (await popupCloseBtn.isDisplayed()) {
             await popupCloseBtn.click();
-            console.log("✅ Popup closed");
+            console.log(" Popup closed");
         }
     }
 
