@@ -1,0 +1,6 @@
+📊 [Imaging] Link Validation Summary
+        Total: 31
+        Passed: 5
+        Client Errors (4xx): 26
+        Server Errors (5xx): 0
+        Network Errors: 0

@@ -1,0 +1,6 @@
+📊 [TV & Home Theater] Link Validation Summary
+        Total: 1
+        Passed: 0
+        Client Errors (4xx): 1
+        Server Errors (5xx): 0
+        Network Errors: 0

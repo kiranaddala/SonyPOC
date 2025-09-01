@@ -1,0 +1,5 @@
+📊 [aibo] Link Validation Summary
+Total: 9
+✅ Passed: 2
+❌ Failed: 7
+⚠️ Errors: 0

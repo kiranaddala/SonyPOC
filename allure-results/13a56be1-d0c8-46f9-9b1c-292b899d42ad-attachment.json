@@ -1,0 +1,107 @@
+[
+  {
+    "menu": "Imaging",
+    "text": "All Interchangeable Lens Cameras",
+    "url": "https://electronics.sony.com/c/all-interchangeable-lens-cameras",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Mirrorless Full-frame",
+    "url": "https://electronics.sony.com/c/full-frame",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Mirrorless APS-C",
+    "url": "https://electronics.sony.com/c/aps-c",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Cinema Line",
+    "url": "https://electronics.sony.com/c/all-cinema-line-cameras",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Accessories",
+    "url": "https://electronics.sony.com/c/interchangeable-lens-camera-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "About Sony Cameras",
+    "url": "https://electronics.sony.com/t/cameras-and-lenses",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "All Lenses",
+    "url": "https://electronics.sony.com/c/lenses",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Full-Frame Lenses",
+    "url": "https://electronics.sony.com/c/full-frame-e-mount",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "APS-C Lenses",
+    "url": "https://electronics.sony.com/c/aps-c-e-mount",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Zoom Lenses",
+    "url": "https://electronics.sony.com/c/zoom-lenses",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Prime Lenses",
+    "url": "https://electronics.sony.com/c/prime-lenses",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Lens Accessories",
+    "url": "https://electronics.sony.com/c/imaging-lens-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "All Vlog & Compact Cameras",
+    "url": "https://electronics.sony.com/c/all-vlog-compact-cameras",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Vlog Cameras",
+    "url": "https://electronics.sony.com/c/vlog-cameras",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "On Sale",
+    "url": "https://electronics.sony.com/c/1?query=:relevance:snaAllCategories:1:snaSupportedUserGroups:customergroup:isVisibleOnPLP:true:offersAndSales:on_sale:offersAndSales:free_with_purchase",
+    "status": 403,
+    "ok": false
+  }
+]

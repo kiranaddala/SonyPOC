@@ -1,0 +1,5 @@
+📊 [TV & Home Theater] Link Validation Summary
+Total: 22
+✅ Passed: 0
+❌ Failed: 22
+⚠️ Errors: 0

@@ -1,0 +1,6 @@
+📊 [aibo] Link Validation Summary
+        Total: 9
+        Passed: 2
+        Client Errors (4xx): 7
+        Server Errors (5xx): 0
+        Network Errors: 0

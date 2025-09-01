@@ -1,0 +1,1 @@
+/c/1?query=:relevance:snaAllCategories:1:snaSupportedUserGroups:customergroup:isVisibleOnPLP:true:offersAndSales:on_sale:offersAndSales:free_with_purchase

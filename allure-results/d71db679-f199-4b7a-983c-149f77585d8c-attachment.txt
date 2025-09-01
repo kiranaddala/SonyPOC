@@ -1,0 +1,5 @@
+Cumulative Link Validation
+Total: 104
+Passed: 7
+Failed: 97
+Errors: 0

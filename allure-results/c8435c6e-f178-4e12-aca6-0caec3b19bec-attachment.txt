@@ -1,0 +1,5 @@
+📊 [Imaging] Link Validation Summary
+Total: 31
+✅ Passed: 5
+❌ Failed: 26
+⚠️ Errors: 0

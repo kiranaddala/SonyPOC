@@ -1,0 +1,23 @@
+{
+  "actions": [
+    {
+      "id": "action5",
+      "type": "pointer",
+      "parameters": {
+        "pointerType": "mouse"
+      },
+      "actions": [
+        {
+          "type": "pointerMove",
+          "button": 0,
+          "x": 0,
+          "y": 0,
+          "duration": 100,
+          "origin": {
+            "element-6066-11e4-a52e-4f735466cecf": "f.1F90EFE2A32C8BED3D79D1E584306D79.d.DFFE318CDA3F58865D1EB256159ACE1C.e.77"
+          }
+        }
+      ]
+    }
+  ]
+}

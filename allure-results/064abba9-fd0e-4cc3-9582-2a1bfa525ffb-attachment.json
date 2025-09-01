@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "id": "action6",
+      "type": "wheel",
+      "parameters": {},
+      "actions": [
+        {
+          "type": "scroll",
+          "x": -748,
+          "y": 3628,
+          "deltaX": 0,
+          "deltaY": 0,
+          "duration": 0,
+          "origin": {
+            "element-6066-11e4-a52e-4f735466cecf": "f.9FB21E4B710821E60E2E8641A2E55F36.d.381B9323F087A163CFEE691CF3A58E06.e.183"
+          }
+        }
+      ]
+    }
+  ]
+}

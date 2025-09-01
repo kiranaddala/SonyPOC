@@ -1,0 +1,156 @@
+[
+  {
+    "menu": "Imaging",
+    "text": "All TVs",
+    "url": "https://electronics.sony.com/c/all-tvs",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "OLED TVs",
+    "url": "https://electronics.sony.com/c/oled",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "LED TVs",
+    "url": "https://electronics.sony.com/c/full-array-led",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Smart TVs",
+    "url": "https://electronics.sony.com/c/google-tv",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Accessories",
+    "url": "https://electronics.sony.com/c/television-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "About Sony TVs",
+    "url": "https://electronics.sony.com/t/televisions",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "All Home Theater & Soundbars",
+    "url": "https://electronics.sony.com/c/all-home-theater-sound-bars",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Soundbars",
+    "url": "https://electronics.sony.com/c/soundbars",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "AV Receivers",
+    "url": "https://electronics.sony.com/c/av-receivers",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Home Theater Speakers",
+    "url": "https://electronics.sony.com/c/home-theater-speakers",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Accessories",
+    "url": "https://electronics.sony.com/c/tv-video-home-theater-sound-bar-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "All Home Projectors",
+    "url": "https://electronics.sony.com/c/all-projectors",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Accessories",
+    "url": "https://electronics.sony.com/c/projector-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Professional Projectors",
+    "url": "https://pro.sony/ue_US/products/laser-projectors",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "All Home Video",
+    "url": "https://electronics.sony.com/c/all-blu-ray",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "4K Ultra-HD Blu-ray Disc Players",
+    "url": "https://electronics.sony.com/c/4k-ultra-hd-blu-ray-disc-players",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Blu-ray Disc Players",
+    "url": "https://electronics.sony.com/c/blu-ray",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "DVD Players",
+    "url": "https://electronics.sony.com/c/dvd-players",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "TV Accessories",
+    "url": "https://electronics.sony.com/c/television-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Projector Accessories",
+    "url": "https://electronics.sony.com/c/projector-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "Home Theater & Soundbar Accessories",
+    "url": "https://electronics.sony.com/c/tv-video-home-theater-sound-bar-accessories",
+    "status": 403,
+    "ok": false
+  },
+  {
+    "menu": "Imaging",
+    "text": "On Sale",
+    "url": "https://electronics.sony.com/c/1?query=:relevance:snaAllCategories:1:snaSupportedUserGroups:customergroup:isVisibleOnPLP:true:offersAndSales:on_sale:offersAndSales:free_with_purchase",
+    "status": 403,
+    "ok": false
+  }
+]

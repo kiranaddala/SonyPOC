@@ -1,0 +1,5 @@
+📊 [Gaming Gear] Link Validation Summary
+Total: 6
+Passed: 0
+Failed: 6
+Errors: 0
