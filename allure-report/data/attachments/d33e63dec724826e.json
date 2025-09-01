@@ -1,0 +1,65 @@
+[
+  {
+    "menu": "aibo",
+    "text": "All aibo",
+    "url": "https://electronics.sony.com/c/aibo",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "Explore aibo",
+    "url": "https://us.aibo.com/",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "Apps & Tools",
+    "url": "https://myaibo.aibo.com/us/#/",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "Services",
+    "url": "https://electronics.sony.com/more/aibo/p/ercsm12",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "Accessories",
+    "url": "https://electronics.sony.com/c/aibo-accessories",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "About aibo",
+    "url": "https://electronics.sony.com/t/specialty-tech",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "aibo Community",
+    "url": "https://electronics.sony.com/aibocommunity",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "Sony aibo Ambassadors",
+    "url": "https://electronics.sony.com/aiboambassadors",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "menu": "aibo",
+    "text": "On Sale",
+    "url": "https://electronics.sony.com/c/1?query=:relevance:snaAllCategories:1:snaSupportedUserGroups:customergroup:isVisibleOnPLP:true:offersAndSales:on_sale:offersAndSales:free_with_purchase",
+    "status": 200,
+    "ok": true
+  }
+]
